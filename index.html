@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DYPATU-ESE Dec 2026 - Block Finder</title>
-<meta name="description" content="Enter your PRN to find your examination block, classroom and bench for the End Semester Examination, December 2026.">
+<meta name="description" content="Enter your PRN to find your examination block, classroom and seat number for the End Semester Examination, December 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -77,7 +77,7 @@
     <ul>
       <li>Reach the examination centre by the reporting time. Entry is only after frisking at the gate.</li>
       <li>Carry your hall ticket and university ID card. Mobile phones, smart watches and other electronic devices are not allowed.</li>
-      <li>Sit only at the bench number shown here and on the seating chart at the block door.</li>
+      <li>Sit only at the seat number shown here and on the seating chart at the block door.</li>
       <li>If your PRN is not found or the details look wrong, contact the Examination Section before the exam.</li>
     </ul>
   </div>
@@ -120,7 +120,7 @@
         '<div class="top"><b>' + esc(h.ex.day) + '</b><small>' + esc(h.ex.session) + ' · ' + esc(h.ex.time) + ' · Report by ' + esc(h.ex.report) + '</small></div>' +
         '<div class="bf-big"><div><span>Block</span><strong>' + esc(h.block) + '</strong></div>' +
         '<div><span>Classroom</span><strong>' + esc(h.room) + '</strong></div>' +
-        '<div><span>Bench</span><strong>' + esc(h.bench) + '</strong></div></div>' +
+        '<div><span>Seat No.</span><strong>' + esc(h.bench) + '</strong></div></div>' +
         '<dl class="bf-rows"><dt>PRN</dt><dd>' + esc(prn) + '</dd>' +
         '<dt>Location</dt><dd>' + esc(loc[0]) + ', ' + esc(loc[1]) + '</dd>' +
         '<dt>Paper</dt><dd>' + esc(h.paper) + '</dd></dl></div>';
