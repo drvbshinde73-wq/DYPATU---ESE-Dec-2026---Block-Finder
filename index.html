@@ -29,6 +29,12 @@
   .bf-head img { width: min(260px, 70vw); height: auto; background: #fff; border-radius: 12px; padding: 8px 12px; }
   .bf-head h1 { margin: 14px 0 4px; font-size: clamp(1.5rem, 5vw, 2rem); }
   .bf-head p { margin: 0; color: var(--ink-2); }
+  .bf-exam { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 6px 0 16px; }
+  .bf-exam div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; text-align: center; box-shadow: var(--shadow); }
+  .bf-exam span { display: block; font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); font-weight: 600; }
+  .bf-exam strong { display: block; font: 800 1.15rem/1.3 "Plus Jakarta Sans", sans-serif; color: var(--brand); }
+  .bf-exam small { display: block; color: var(--ink-2); font-size: .85rem; }
+  .bf-label { display: block; font-weight: 600; margin: 0 2px 2px; }
   .bf-form { display: flex; gap: 8px; margin-top: 8px; }
   .bf-form input { flex: 1; min-width: 0; font: 600 1.15rem/1.2 Inter, system-ui, sans-serif; letter-spacing: .04em; padding: 14px 16px; border-radius: 12px;
                    border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); }
@@ -63,8 +69,13 @@
     <p>End Semester Examination, December 2026</p>
   </div>
 
+  <div class="bf-exam" id="bfExam">
+    <div><span>Date of Examination</span><strong id="exDate">09/12/2026</strong><small id="exDay">Wednesday</small></div>
+    <div><span>Time of Examination</span><strong id="exTime">12:00 PM – 02:00 PM</strong><small id="exSession">Session II</small></div>
+  </div>
+
+  <label for="prn" class="bf-label">Enter your PRN</label>
   <form class="bf-form" id="bfForm" autocomplete="off">
-    <label for="prn" class="sr-only" style="position:absolute;left:-9999px">PRN</label>
     <input id="prn" name="prn" inputmode="numeric" placeholder="Enter your PRN" maxlength="20" required>
     <button class="btn primary" type="submit">Find</button>
   </form>
@@ -91,6 +102,14 @@
   var form = document.getElementById('bfForm');
   var input = document.getElementById('prn');
   var out = document.getElementById('bfResult');
+
+  if (EXAMS.length) {
+    var ex0 = EXAMS[0];
+    document.getElementById('exDate').textContent = ex0.date;
+    document.getElementById('exDay').textContent = ex0.day.split(',')[0];
+    document.getElementById('exTime').textContent = ex0.time;
+    document.getElementById('exSession').textContent = ex0.session;
+  }
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 
