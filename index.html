@@ -78,9 +78,7 @@
     <p>End Semester Examination, December 2026</p>
   </div>
 
-  <div class="bf-exam" id="bfExam">
-    <div class="wide"><span>Date of Examination</span><strong id="exDate">09/12/2026</strong><small id="exDay">Wednesday</small></div>
-  </div>
+  <div class="bf-exam" id="bfExam"></div>
 
   <label for="prn" class="bf-label">Enter your PRN</label>
   <form class="bf-form" id="bfForm" autocomplete="off">
@@ -104,7 +102,7 @@
   <p class="bf-foot">Dr. Vinayak Shinde · Office of the Controller of Examinations · D. Y. Patil Agriculture &amp; Technical University, Talsande, Kolhapur</p>
 </main>
 
-<script src="assets/seating.js?v=20261209e"></script>
+<script src="assets/seating.js?v=20261210a"></script>
 <script>
 (function () {
   var EXAMS = window.SEATING || [];
@@ -116,13 +114,18 @@
   function modeText(ex) { return isOnline(ex) ? 'Online exam · Computer lab' : 'Offline exam · Classroom'; }
 
   if (EXAMS.length) {
-    var ex0 = EXAMS[0];
-    document.getElementById('exDate').textContent = ex0.date;
-    document.getElementById('exDay').textContent = ex0.day.split(',')[0];
-    var box = document.getElementById('bfExam');
+    var box = document.getElementById('bfExam'), lastDate = null, perDate = {};
+    EXAMS.forEach(function (ex) { perDate[ex.date] = (perDate[ex.date] || 0) + 1; });
     EXAMS.forEach(function (ex) {
+      if (ex.date !== lastDate) {
+        lastDate = ex.date;
+        var h = document.createElement('div'); h.className = 'wide';
+        h.innerHTML = '<span>Date of Examination</span><strong>' + esc(ex.date) + '</strong><small>' + esc(ex.day.split(',')[0]) + '</small>';
+        box.appendChild(h);
+      }
       var d = document.createElement('div');
-      if (isOnline(ex)) d.className = 'on';
+      if (perDate[ex.date] === 1) d.className = 'wide';
+      if (isOnline(ex)) d.className += ' on';
       d.innerHTML = '<span>' + esc(ex.session) + ' · Time</span><strong>' + esc(ex.time) + '</strong>' +
         (ex.reporting ? '<small>Reporting time ' + esc(ex.reporting) + '</small>' : '') +
         '<span class="tag' + (isOnline(ex) ? ' on' : '') + '">' + esc(modeText(ex)) + '</span>';

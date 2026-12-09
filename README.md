@@ -20,9 +20,10 @@ This repository is public, so `assets/seating.js` holds only PRN and seat detail
 
 Add another object to `window.SEATING` in `assets/seating.js`, with the same fields: `date`, `day`, `session`, `time`, `rooms`, `papers` and `seats`. A student with several exams sees one card per exam.
 
-Current data, 09/12/2026:
+Current data:
 
-- Session II, offline (12:00 PM – 02:00 PM): 515 candidates in 17 classrooms (classroom + bench no.).
-- Session III, online MOOC Course – I (02:30 PM – 04:30 PM, reporting 02:00 PM): 215 candidates in 12 computer labs (computer lab only).
+- 09/12/2026, Session II, offline (12:00 PM – 02:00 PM): 515 candidates in 17 classrooms (classroom + bench no.).
+- 09/12/2026, Session III, online MOOC Course – I (02:30 PM – 04:30 PM, reporting 02:00 PM): 215 candidates in 12 computer labs (computer lab only).
+- 10/12/2026, Session I, offline (09:30 AM – 11:30 AM): 461 candidates in 15 classrooms (Sem-III regular and Sem-III / IV backlog).
 
 An online session has `"mode": "Online"`; the page then shows only the Computer Lab instead of Classroom and Bench No.
