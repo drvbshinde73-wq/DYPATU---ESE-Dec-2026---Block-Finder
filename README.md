@@ -27,5 +27,6 @@ Current data:
 - 09/12/2026, Session III, online MOOC Course – I (02:30 PM – 04:30 PM, reporting 02:00 PM): 215 candidates in 12 computer labs (computer lab only).
 - 10/12/2026, Session I, offline (09:30 AM – 11:30 AM): 461 candidates in 15 classrooms (Sem-III regular and Sem-III / IV backlog).
 - 10/12/2026, Session II, offline (12:00 PM – 02:00 PM): 163 candidates in 6 classrooms (Sem-V regular and BCA Sem-VI backlog).
+- 10/12/2026, Session III, offline (02:30 PM – 04:30 PM): 70 candidates in 3 classrooms (Final Year Sem-VII, Agri Engg and Food Tech).
 
 An online session has `"mode": "Online"`; the page then shows only the Computer Lab instead of Classroom and Bench No.
