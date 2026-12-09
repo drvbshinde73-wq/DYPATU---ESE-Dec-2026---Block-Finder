@@ -20,4 +20,4 @@ This repository is public, so `assets/seating.js` holds only PRN and seat detail
 
 Add another object to `window.SEATING` in `assets/seating.js`, with the same fields: `date`, `day`, `session`, `time`, `rooms`, `papers` and `seats`. A student with several exams sees one card per exam.
 
-Current data: 09/12/2026, Session II (12:00 PM – 02:00 PM). 341 candidates in 11 classrooms.
+Current data: 09/12/2026, Session II (12:00 PM – 02:00 PM). 515 candidates in 17 classrooms.
