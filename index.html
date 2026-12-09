@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DYPATU-ESE Dec 2026 - Block Finder</title>
-<meta name="description" content="Enter your PRN to find your examination classroom, bench number, date and time for the End Semester Examination, December 2026.">
+<meta name="description" content="Enter your PRN to find your examination classroom or computer lab, bench or computer number, date and time for the End Semester Examination, December 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
   :root { --bg: #f4f6fb; --surface: #ffffff; --ink: #141a33; --ink-2: #4a5272; --line: #dfe4ef;
-          --brand: #1f2d5c; --brand-2: #6b2d5c; --bad: #c62828; --radius: 14px;
+          --brand: #1f2d5c; --brand-2: #6b2d5c; --bad: #c62828; --online: #1b7f3b; --radius: 14px;
           --shadow: 0 1px 2px rgba(20,26,51,.06), 0 8px 24px rgba(20,26,51,.06); color-scheme: light; }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
@@ -34,6 +34,14 @@
   .bf-exam span { display: block; font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); font-weight: 600; }
   .bf-exam strong { display: block; font: 800 1.15rem/1.3 "Plus Jakarta Sans", sans-serif; color: var(--brand); }
   .bf-exam small { display: block; color: var(--ink-2); font-size: .85rem; }
+  .bf-exam .wide { grid-column: 1 / -1; }
+  .bf-exam .on { border-color: color-mix(in srgb, var(--online) 45%, var(--line)); }
+  .bf-exam .on strong { color: var(--online); }
+  .tag { display: inline-block; font: 700 .7rem/1 Inter, sans-serif; letter-spacing: .06em; text-transform: uppercase; padding: 4px 8px; border-radius: 999px;
+         background: color-mix(in srgb, var(--brand) 12%, #fff); color: var(--brand); margin-top: 6px; }
+  .tag.on { background: color-mix(in srgb, var(--online) 14%, #fff); color: var(--online); }
+  .bf-card .top .tag { float: right; margin: 2px 0 0 8px; background: rgba(255,255,255,.2); color: #fff; }
+  .bf-card.online .top { background: linear-gradient(135deg, var(--online), color-mix(in srgb, var(--online) 60%, var(--brand))); }
   .bf-label { display: block; font-weight: 600; margin: 0 2px 2px; }
   .bf-form { display: flex; gap: 8px; margin-top: 8px; }
   .bf-form input { flex: 1; min-width: 0; font: 600 1.15rem/1.2 Inter, system-ui, sans-serif; letter-spacing: .04em; padding: 14px 16px; border-radius: 12px;
@@ -70,8 +78,7 @@
   </div>
 
   <div class="bf-exam" id="bfExam">
-    <div><span>Date of Examination</span><strong id="exDate">09/12/2026</strong><small id="exDay">Wednesday</small></div>
-    <div><span>Time of Examination</span><strong id="exTime">12:00 PM – 02:00 PM</strong><small id="exSession">Session II</small></div>
+    <div class="wide"><span>Date of Examination</span><strong id="exDate">09/12/2026</strong><small id="exDay">Wednesday</small></div>
   </div>
 
   <label for="prn" class="bf-label">Enter your PRN</label>
@@ -88,14 +95,15 @@
     <ul>
       <li>Reach the examination centre well before the examination time. Entry is only after frisking at the gate.</li>
       <li>Carry your hall ticket and university ID card. Mobile phones, smart watches and other electronic devices are not allowed.</li>
-      <li>Sit only at the bench number shown here and on the seating chart at the classroom door.</li>
+      <li><b>Offline exam (classroom):</b> sit only at the bench number shown here and on the seating chart at the classroom door.</li>
+      <li><b>Online exam (computer lab):</b> report to your computer lab by the reporting time and sit only at the computer (PC) number shown here and on the chart at the lab door.</li>
       <li>If your PRN is not found or the details look wrong, contact the Examination Section before the exam.</li>
     </ul>
   </div>
   <p class="bf-foot">Dr. Vinayak Shinde · Office of the Controller of Examinations · D. Y. Patil Agriculture &amp; Technical University, Talsande, Kolhapur</p>
 </main>
 
-<script src="assets/seating.js?v=20261209c"></script>
+<script src="assets/seating.js?v=20261209d"></script>
 <script>
 (function () {
   var EXAMS = window.SEATING || [];
@@ -103,12 +111,22 @@
   var input = document.getElementById('prn');
   var out = document.getElementById('bfResult');
 
+  function isOnline(ex) { return ex.mode === 'Online'; }
+  function modeText(ex) { return isOnline(ex) ? 'Online exam · Computer lab' : 'Offline exam · Classroom'; }
+
   if (EXAMS.length) {
     var ex0 = EXAMS[0];
     document.getElementById('exDate').textContent = ex0.date;
     document.getElementById('exDay').textContent = ex0.day.split(',')[0];
-    document.getElementById('exTime').textContent = ex0.time;
-    document.getElementById('exSession').textContent = ex0.session;
+    var box = document.getElementById('bfExam');
+    EXAMS.forEach(function (ex) {
+      var d = document.createElement('div');
+      if (isOnline(ex)) d.className = 'on';
+      d.innerHTML = '<span>' + esc(ex.session) + ' · Time</span><strong>' + esc(ex.time) + '</strong>' +
+        (ex.reporting ? '<small>Reporting time ' + esc(ex.reporting) + '</small>' : '') +
+        '<span class="tag' + (isOnline(ex) ? ' on' : '') + '">' + esc(modeText(ex)) + '</span>';
+      box.appendChild(d);
+    });
   }
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -134,15 +152,19 @@
       return;
     }
     out.innerHTML = hits.map(function (h) {
+      var on = isOnline(h.ex);
       var loc = h.ex.rooms[h.room] || ['', ''];
-      return '<div class="bf-card">' +
-        '<div class="top"><b>' + esc(h.ex.day) + '</b><small>' + esc(h.ex.session) + ' · ' + esc(h.ex.time) + '</small></div>' +
-        '<div class="bf-big"><div><span>Classroom No.</span><strong>' + esc(h.room) + '</strong></div>' +
-        '<div><span>Bench No.</span><strong>' + esc(h.bench) + '</strong></div></div>' +
+      var place = on ? '<dt>Mode</dt><dd>Online examination in the computer lab</dd>'
+                     : '<dt>Mode</dt><dd>Offline examination in the classroom</dd><dt>Location</dt><dd>' + esc(loc[0]) + ', ' + esc(loc[1]) + '</dd>';
+      return '<div class="bf-card' + (on ? ' online' : '') + '">' +
+        '<div class="top"><span class="tag">' + (on ? 'Online' : 'Offline') + '</span><b>' + esc(h.ex.day) + '</b><small>' + esc(h.ex.session) + ' · ' + esc(h.ex.time) + '</small></div>' +
+        '<div class="bf-big"><div><span>' + (on ? 'Computer Lab' : 'Classroom No.') + '</span><strong>' + esc(on ? h.room.replace(/^Computer Lab\s*/i, 'Lab ') : h.room) + '</strong></div>' +
+        '<div><span>' + (on ? 'Computer No. (PC)' : 'Bench No.') + '</span><strong>' + esc(h.bench) + '</strong></div></div>' +
         '<dl class="bf-rows"><dt>PRN</dt><dd>' + esc(prn) + '</dd>' +
         '<dt>Date of Examination</dt><dd>' + esc(h.ex.date) + ' (' + esc(h.ex.day.split(',')[0]) + ')</dd>' +
         '<dt>Time of Examination</dt><dd>' + esc(h.ex.time) + '</dd>' +
-        '<dt>Location</dt><dd>' + esc(loc[0]) + ', ' + esc(loc[1]) + '</dd>' +
+        (h.ex.reporting ? '<dt>Reporting Time</dt><dd>' + esc(h.ex.reporting) + '</dd>' : '') +
+        place +
         '<dt>Paper</dt><dd>' + esc(h.paper) + '</dd></dl></div>';
     }).join('');
   }

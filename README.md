@@ -9,7 +9,7 @@ It is a static site (plain HTML and JavaScript, no server). Open `index.html` in
 | File | What it holds |
 | --- | --- |
 | `index.html` | The Block Finder page |
-| `assets/seating.js` | Seating data, one entry per exam session: PRN → classroom, bench no., paper |
+| `assets/seating.js` | Seating data, one entry per exam session: PRN → classroom or computer lab, bench no. or PC no., paper |
 | `assets/dyp-atu-logo.png` | University logo |
 
 ## Privacy
@@ -20,4 +20,9 @@ This repository is public, so `assets/seating.js` holds only PRN and seat detail
 
 Add another object to `window.SEATING` in `assets/seating.js`, with the same fields: `date`, `day`, `session`, `time`, `rooms`, `papers` and `seats`. A student with several exams sees one card per exam.
 
-Current data: 09/12/2026, Session II (12:00 PM – 02:00 PM). 515 candidates in 17 classrooms.
+Current data, 09/12/2026:
+
+- Session II, offline (12:00 PM – 02:00 PM): 515 candidates in 17 classrooms (classroom + bench no.).
+- Session III, online MOOC Course – I (02:30 PM – 04:30 PM, reporting 02:00 PM): 215 candidates in 12 computer labs (lab + computer no.).
+
+An online session has `"mode": "Online"`; the page then shows Computer Lab and Computer No. (PC) instead of Classroom and Bench No.
