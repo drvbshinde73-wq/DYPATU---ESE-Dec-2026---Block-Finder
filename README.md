@@ -33,5 +33,6 @@ Current data:
 - 11/12/2026, Session II, online (12:00 PM – 01:00 PM, reporting 11:30 AM): 173 B.Tech CSE candidates, Elective-I (Information Network Security), in 10 computer labs.
 - 11/12/2026, Session III, online (02:30 PM – 04:30 PM, reporting 02:00 PM): 221 candidates (B.Tech CSE 143, AIML 51, DS 27), MOOC-II Introduction to Large Language Models, in 12 computer labs.
 - 14/12/2026, Session I, offline (09:30 AM – 11:30 AM): 382 candidates in 13 classrooms (Sem-III regular and Sem-III / IV backlog).
+- 14/12/2026, Session II, offline (12:00 PM – 02:00 PM): 163 candidates in 6 classrooms (Sem-V regular and Sem-V / VI backlog).
 
 An online session has `"mode": "Online"`; the page then shows only the Computer Lab instead of Classroom and Bench No.
