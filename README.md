@@ -38,5 +38,6 @@ Current data:
 - 15/12/2026, Session I, offline (09:30 AM – 11:30 AM): 412 candidates in 14 classrooms (Sem-III regular and Sem-III / IV backlog).
 - 15/12/2026, Session II, offline (12:00 PM – 02:00 PM): 517 candidates in 17 classrooms (Sem-V regular and Sem-V / VI backlog; BCA Elective-I in CR-20 to CR-22).
 - 16/12/2026, Session I, offline (09:30 AM – 11:30 AM): 299 candidates in 11 classrooms (Sem-III regular and Sem-III / IV backlog).
+- 16/12/2026, Session II, offline (12:00 PM – 02:00 PM): 160 candidates in 6 classrooms (Sem-V regular and Sem-VI backlog).
 
 An online session has `"mode": "Online"`; the page then shows only the Computer Lab instead of Classroom and Bench No.
