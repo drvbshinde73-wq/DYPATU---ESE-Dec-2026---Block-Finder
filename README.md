@@ -36,7 +36,7 @@ Current data:
 - 14/12/2026, Session II, offline (12:00 PM – 02:00 PM): 163 candidates in 6 classrooms (Sem-V regular and Sem-V / VI backlog).
 - 14/12/2026, Session III, offline (02:30 PM – 04:30 PM): 70 candidates in 3 classrooms (Final Year Sem-VII, Agri Engg and Food Tech; one student without PRN not listed).
 - 15/12/2026, Session I, offline (09:30 AM – 11:30 AM): 412 candidates in 14 classrooms (Sem-III regular and Sem-III / IV backlog).
-- 15/12/2026, Session II, offline (12:00 PM – 02:00 PM): 436 candidates in 14 classrooms (Sem-V regular and Sem-V / VI backlog).
+- 15/12/2026, Session II, offline (12:00 PM – 02:00 PM): 517 candidates in 17 classrooms (Sem-V regular and Sem-V / VI backlog; BCA Elective-I in CR-20 to CR-22).
 - 16/12/2026, Session I, offline (09:30 AM – 11:30 AM): 299 candidates in 11 classrooms (Sem-III regular and Sem-III / IV backlog).
 
 An online session has `"mode": "Online"`; the page then shows only the Computer Lab instead of Classroom and Bench No.
