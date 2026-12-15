@@ -41,3 +41,4 @@ Current data:
 - 16/12/2026, Session II, offline (12:00 PM – 02:00 PM): 160 candidates in 6 classrooms (Sem-V regular and Sem-VI backlog).
 
 An online session has `"mode": "Online"`; the page then shows only the Computer Lab instead of Classroom and Bench No.
+- 16/12/2026 Session III (02:30 PM – 04:30 PM): B.Tech Agricultural Engineering Sem-VII, Landscape Irrigation Design and Management (34 students, CR-37 & CR-38).
