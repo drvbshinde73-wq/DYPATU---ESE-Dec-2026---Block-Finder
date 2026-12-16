@@ -42,3 +42,4 @@ Current data:
 
 An online session has `"mode": "Online"`; the page then shows only the Computer Lab instead of Classroom and Bench No.
 - 16/12/2026 Session III (02:30 PM – 04:30 PM): B.Tech Agricultural Engineering Sem-VII, Landscape Irrigation Design and Management (34 students, CR-37 & CR-38).
+- 17/12/2026 Session I (09:30 AM – 11:30 AM): 179 students (Sem-III regular: B.Sc. DS, BCA, MCA; backlog: CSE, BCA, AE, FT, MBA-ABM), CR-37 to CR-33.
