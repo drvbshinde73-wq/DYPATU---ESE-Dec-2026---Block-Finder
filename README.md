@@ -46,3 +46,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 17/12/2026 Online (computer labs): 09:30–10:30 AM B.Tech CSE BTCSE032304 (141) + B.Tech DS BTDS032304 (71); 10:45–11:45 AM B.Tech AIML BTAIML032304 (164); 12:15–01:15 PM MCA (Sandwich) MCAS012301 (204).
 - 17/12/2026 Session II (12:00 PM – 02:00 PM) Offline: B.Tech Food Technology BTFT013604 New Food Product Development (Backlog), 1 student, CR-37.
 - 17/12/2026 Session II (12:00 PM – 02:00 PM) Offline updated to full list: 515 PRNs in CR-37 to CR-22 (CSE C# .Net, AIML/DS Big Data Analytics, B.Sc. DS, BCA, plus 3 backlog).
+- 18/12/2026 Session I (09:30 AM – 11:30 AM) Offline: BCA Sem-IV backlog BCA022404 Introduction to Internet of Things, 1 student, CR-37.
