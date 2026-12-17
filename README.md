@@ -53,3 +53,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 18/12/2026 Session I: backlog as directed - CR-37: AIML/DS Intro to ML + BCA IoT (17); CR-38: CSE RDBMS, Agri, Food Tech, BBA, MBA-ABM (22).
 - 18/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 166 PRNs in CR-37 to CR-32 (Agri Drainage Engg., Food Tech FQSSC, BBA Corporate Accounting, BCA Sem-VI backlog in CR-37).
 - 18/12/2026 Session II: 2 BCA students shown with both papers (Cyber Security and Computational Mathematics), same bench.
+- 18/12/2026 Session I: restored to the seating already shared with students (BCA IoT at CR-37/1, CSE RDBMS CR-37/2-17, AIML ML CR-37/18-20 & CR-38/1-12).
