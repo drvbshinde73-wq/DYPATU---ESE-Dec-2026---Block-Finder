@@ -49,3 +49,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 18/12/2026 Session I (09:30 AM – 11:30 AM) Offline: BCA Sem-IV backlog BCA022404 Introduction to Internet of Things, 1 student, CR-37.
 - 18/12/2026 Session I updated to full list: 329 PRNs in CR-37 to CR-28 (Sem-III regular, Sem-III/IV backlog in CR-37/38).
 - 18/12/2026 Session I: backlog block re-ordered by programme (BCA student moved from CR-37/1 to CR-38/9); CR-39 onward unchanged.
+- 18/12/2026 Session I: backlog courses split 4 + 4 (CR-37: 20, CR-38: 19), whole courses per room.
