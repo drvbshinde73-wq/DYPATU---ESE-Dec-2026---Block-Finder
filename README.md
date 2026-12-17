@@ -51,3 +51,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 18/12/2026 Session I: backlog block re-ordered by programme (BCA student moved from CR-37/1 to CR-38/9); CR-39 onward unchanged.
 - 18/12/2026 Session I: backlog courses split 4 + 4 (CR-37: 20, CR-38: 19), whole courses per room.
 - 18/12/2026 Session I: backlog as directed - CR-37: AIML/DS Intro to ML + BCA IoT (17); CR-38: CSE RDBMS, Agri, Food Tech, BBA, MBA-ABM (22).
+- 18/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 166 PRNs in CR-37 to CR-32 (Agri Drainage Engg., Food Tech FQSSC, BBA Corporate Accounting, BCA Sem-VI backlog in CR-37).
