@@ -55,3 +55,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 18/12/2026 Session II: 2 BCA students shown with both papers (Cyber Security and Computational Mathematics), same bench.
 - 18/12/2026 Session I: restored to the seating already shared with students (BCA IoT at CR-37/1, CSE RDBMS CR-37/2-17, AIML ML CR-37/18-20 & CR-38/1-12).
 - 18/12/2026 Session III (02:30 PM – 04:30 PM) Offline: B.Tech Agri. Engg. Sem-VII AE004702 Food Packaging Technology, 34 students (CR-37: 20, CR-38: 14).
+- 19/12/2026 Session I (09:30 AM – 11:30 AM): 568 students, CR-37–CR-40, CR-31–33, CR-25–29, CR-19–22 and CR-24 (Saturday additional classroom).
