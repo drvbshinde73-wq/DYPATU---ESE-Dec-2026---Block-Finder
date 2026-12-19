@@ -60,3 +60,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 19/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 255 students in CR-37–40, CR-31–33, CR-29 (CSE Big Data 173, BCA Computational Mathematics 81, Food Tech Sem-VI backlog 1 at CR-37/1).
 - 19/12/2026 Online: replaced with the Revised consolidated plan. Session I 09:30–10:30 AM MCA (S) MERN Stack 204 (unchanged); Session II 12:00–01:00 PM Image Processing 185 (Labs 1–9, 13) and ELE-I Data Mining 56 (Labs 14–15).
 - 21/12/2026 Session I (09:30 AM – 11:30 AM) Offline: 319 students in CR-37–40, CR-31–33, CR-29, CR-25, CR-26 (Sem-III regular; AE/FT backlog CR-37, CSE Java & AIML R Programming backlog CR-38).
+- 21/12/2026 Session I: re-allocated so no student repeats an earlier room+bench; backlog spread over CR-37 (Agri), CR-38 (FT), CR-39 (CSE Java), CR-40 (AIML R Prog.).
