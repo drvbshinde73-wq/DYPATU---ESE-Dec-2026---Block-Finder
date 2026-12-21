@@ -64,3 +64,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 21/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 141 students in CR-37, CR-38, CR-39, CR-29 (BBA Taxation, FT Elective-I, Agri Farm Machinery-I, CSE Blockchain backlog CR-38/30).
 - 21/12/2026 Session III (02:30 PM – 04:30 PM) Offline: B.Tech Agri. Engg. Sem-VII AE004704 Flood and Control Measures, 34 students in CR-29.
 - 21/12/2026 Session III: moved to ground floor, CR-39 (20) and CR-40 (14).
+- 22/12/2026 Session I (09:30 AM – 11:30 AM) Offline: 2 backlog students in CR-40 (Agri Watershed Hydrology, AIML Theory of Computation).
