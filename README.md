@@ -66,3 +66,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 21/12/2026 Session III: moved to ground floor, CR-39 (20) and CR-40 (14).
 - 22/12/2026 Session I (09:30 AM – 11:30 AM) Offline: 2 backlog students in CR-40 (Agri Watershed Hydrology, AIML Theory of Computation).
 - 22/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 1 Food Tech Sem-VI backlog student (Elective-II) in CR-38.
+- 22/12/2026 Session II: moved to CR-40, Bench 1.
