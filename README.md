@@ -67,3 +67,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 22/12/2026 Session I (09:30 AM – 11:30 AM) Offline: 2 backlog students in CR-40 (Agri Watershed Hydrology, AIML Theory of Computation).
 - 22/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 1 Food Tech Sem-VI backlog student (Elective-II) in CR-38.
 - 22/12/2026 Session II: moved to CR-40, Bench 1.
+- 23/12/2026 Session I (09:30 AM – 11:30 AM) Offline: 173 students in CR-37–40 and CR-29 (Agri Machine Design, MBA/ABM/PHM, BBA).
