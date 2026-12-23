@@ -71,3 +71,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 23/12/2026 Session I: CR-29 not used; BBA moved to CR-31 and CR-32.
 - 23/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 70 students in CR-37–39 (Agri Renewable Power Sources, BBA Services Marketing).
 - 23/12/2026 Session III (02:30 PM – 04:30 PM) Offline: Agri Engg. Sem-VII AE004706 Python Programming, 34 students, CR-38 (17) and CR-37 (17); no student repeats an earlier bench number.
+- 28/12/2026 Session I (09:30 AM – 11:30 AM) Offline: 94 students in CR-37–40 (Agri Engg. Maths-III, MBA Security Analysis incl. 1 backlog); BBA MOOC list excluded as instructed.
