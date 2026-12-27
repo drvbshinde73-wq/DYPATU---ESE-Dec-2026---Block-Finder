@@ -73,3 +73,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 23/12/2026 Session III (02:30 PM – 04:30 PM) Offline: Agri Engg. Sem-VII AE004706 Python Programming, 34 students, CR-38 (17) and CR-37 (17); no student repeats an earlier bench number.
 - 28/12/2026 Session I (09:30 AM – 11:30 AM) Offline: 94 students in CR-37–40 (Agri Engg. Maths-III, MBA Security Analysis incl. 1 backlog); BBA MOOC list excluded as instructed.
 - 28/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 105 students in CR-37–40 (Agri Engg. Sem-V Dairy & Food Engg.; Sem-I backlogs spread over all 4 ground-floor rooms).
+- 28/12/2026 Session III (02:30 PM – 04:30 PM) Offline: 42 Sem-II backlog students (with PRN) in CR-37–40; 4 BCA students with PRN awaited are on the sheets only.
