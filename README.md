@@ -75,3 +75,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 28/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 105 students in CR-37–40 (Agri Engg. Sem-V Dairy & Food Engg.; Sem-I backlogs spread over all 4 ground-floor rooms).
 - 28/12/2026 Session III (02:30 PM – 04:30 PM) Offline: 42 Sem-II backlog students (with PRN) in CR-37–40; 4 BCA students with PRN awaited are on the sheets only.
 - 28/12/2026 Session III: PRNs added for the 4 BCA students (from earlier suspension lists); 46 students on the site.
+- 28/12/2026 Session II: added BBA Sem-V Compensation Management (17 students) as a separate block in CR-31; earlier seats unchanged.
