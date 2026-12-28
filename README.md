@@ -77,3 +77,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 28/12/2026 Session III: PRNs added for the 4 BCA students (from earlier suspension lists); 46 students on the site.
 - 28/12/2026 Session II: added BBA Sem-V Compensation Management (17 students) as a separate block in CR-31; earlier seats unchanged.
 - 29/12/2026 Session I (09:30 AM – 11:30 AM) Offline: 1 Agri Engg. Sem-IV backlog student (Theory of Structures) in CR-37.
+- 29/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 47 Sem-I backlog students in CR-37–40.
