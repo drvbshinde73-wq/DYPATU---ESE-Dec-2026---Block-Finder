@@ -80,3 +80,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 29/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 47 Sem-I backlog students in CR-37–40.
 - 29/12/2026 Session II: added 47 First Year Engineering Physics (2025 batch) backlog students in spare benches of CR-38/39/40; earlier seats unchanged.
 - 29/12/2026 Session III (02:30 PM – 04:30 PM) Offline: 67 Sem-II backlog students in CR-37–40.
+- 29/12/2026 Session III: added 18 First Year Operating System backlog students (CR-38 Benches 16–30, CR-39 Benches 13–15); earlier seats unchanged.
