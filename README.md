@@ -82,3 +82,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 29/12/2026 Session III (02:30 PM – 04:30 PM) Offline: 67 Sem-II backlog students in CR-37–40.
 - 29/12/2026 Session III: added 18 First Year Operating System backlog students (CR-38 Benches 16–30, CR-39 Benches 13–15); earlier seats unchanged.
 - 29/12/2026 Session III: re-allocated 85 students into 3 classrooms (CR-37, CR-38, CR-39) with courses balanced per room.
+- 29/12/2026 Session II: added 15 First Year Operating System (Sem-I, 2025 batch) students in CR-40 Benches 14–28; earlier seats unchanged.
