@@ -84,3 +84,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 29/12/2026 Session III: re-allocated 85 students into 3 classrooms (CR-37, CR-38, CR-39) with courses balanced per room.
 - 29/12/2026 Session II: added 15 First Year Operating System (Sem-I, 2025 batch) students in CR-40 Benches 14–28; earlier seats unchanged.
 - 29/12/2026 Session II: added 1 MCA Java Programming backlog student in CR-40 Bench 29.
+- 30/12/2026 Session I (09:30 AM – 11:30 AM) Offline: 97 Sem-III regular students (AE Communication Skills & PD, MBA Warehouse & Inventory Mgmt) in CR-37–40.
