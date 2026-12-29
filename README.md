@@ -86,3 +86,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 29/12/2026 Session II: added 1 MCA Java Programming backlog student in CR-40 Bench 29.
 - 30/12/2026 Session I (09:30 AM – 11:30 AM) Offline: 97 Sem-III regular students (AE Communication Skills & PD, MBA Warehouse & Inventory Mgmt) in CR-37–40.
 - 30/12/2026 Session I: re-allotted per user: AE 25 (CR-37) + 24 (CR-38), MBA 24 (CR-39) + 24 (CR-40).
+- 30/12/2026 Session I: added BBA Sem-III Health and Wellness (50) in CR-31 (25) and CR-32 (25); earlier seats unchanged.
