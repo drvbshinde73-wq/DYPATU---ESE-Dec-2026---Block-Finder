@@ -92,3 +92,14 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 31/12/2026 Session I (09:30 AM – 11:30 AM) Offline: 100 students in CR-37–40 (AE Engg. Properties 49 + 3 backlog in CR-37/38; MBA Strategic Supply Chain Mgmt 24 + 24 in CR-39/40).
 - 31/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 82 students in CR-37–39 (AE Watershed Planning 30 + 23; Sem-I backlogs 12 + BBA Brand Management 17 in CR-39).
 - 31/12/2026 Session III (02:30 PM – 04:30 PM) Offline: 14 Sem-II backlog students in CR-37.
+- 01/01/2027 Session I (09:30 AM – 11:30 AM) Offline: 20 students in CR-37 (20).
+- 01/01/2027 Session II (12:00 PM – 02:00 PM) Offline: 30 students in CR-37 (30).
+- 01/01/2027 Session III (02:30 PM – 04:30 PM) Offline: 31 students in CR-37 (16), CR-38 (15).
+- 02/01/2027 Session I (09:30 AM – 11:30 AM) Offline: 55 students in CR-37 (28), CR-38 (27).
+- 02/01/2027 Session II (12:00 PM – 02:00 PM) Offline: 147 students in CR-37 (30), CR-38 (30), CR-39 (30), CR-40 (30), CR-31 (27).
+- 02/01/2027 Session III (02:30 PM – 04:30 PM) Offline: 103 students in CR-37 (30), CR-38 (30), CR-39 (30), CR-40 (13).
+- 04/01/2027 Session I (09:30 AM – 11:30 AM) Offline: 44 students in CR-37 (22), CR-38 (22).
+- 04/01/2027 Session II (12:00 PM – 02:00 PM) Offline: 45 students in CR-37 (25), CR-38 (20).
+- 04/01/2027 Session III (02:30 PM – 04:30 PM) Offline: 51 students in CR-37 (30), CR-38 (21).
+- 05/01/2027 Session II (12:00 PM – 02:00 PM) Offline: 23 students in CR-37 (23).
+- 05/01/2027 Session III (02:30 PM – 04:30 PM) Offline: 18 students in CR-37 (18).
