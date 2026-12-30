@@ -89,3 +89,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 30/12/2026 Session I: added BBA Sem-III Health and Wellness (50) in CR-31 (25) and CR-32 (25); earlier seats unchanged.
 - 30/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 113 students in 4 classrooms (minimum blocks, 30 per room). CR-37: First Year backlog Engg. Chemistry, Software Engg., B.Sc. DS, BCA, MCA(S), M.Sc. Chem (29). CR-38: Agri Crop Production, Food Tech, BBA Financial Accounting 2025 batch + Agri AI in Agriculture 1-17 (30). CR-39: AI in Agriculture (30). CR-40: AI in Agriculture incl. 1 backlog (7) + BBA Sem-V HRIS (17).
 - 30/12/2026 Session III (02:30 PM – 04:30 PM): AE001104 Principles of Soil Science (2 students, CR-37), rescheduled from 12:00 PM by notice.
+- 30/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 110 students (Sem-V regular AE AI in Agriculture, BBA HRIS; Sem-I backlogs) in CR-37–40.
