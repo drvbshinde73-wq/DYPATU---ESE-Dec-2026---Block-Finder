@@ -87,3 +87,5 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 30/12/2026 Session I (09:30 AM – 11:30 AM) Offline: 97 Sem-III regular students (AE Communication Skills & PD, MBA Warehouse & Inventory Mgmt) in CR-37–40.
 - 30/12/2026 Session I: re-allotted per user: AE 25 (CR-37) + 24 (CR-38), MBA 24 (CR-39) + 24 (CR-40).
 - 30/12/2026 Session I: added BBA Sem-III Health and Wellness (50) in CR-31 (25) and CR-32 (25); earlier seats unchanged.
+- 30/12/2026 Session II (12:00 PM – 02:00 PM) Offline: 109 students. CR-37: First Year backlog Engg. Chemistry, Software Engg., B.Sc. DS (23). CR-38: BCA, MCA(S), Agri Crop Production, Food Tech, M.Sc. Chem (16). CR-39/CR-40/CR-31: Agri Sem-V AI in Agriculture (53). CR-32: BBA Sem-V HRIS (17).
+- 30/12/2026 Session III (02:30 PM – 04:30 PM): AE001104 Principles of Soil Science (2 students, CR-37), rescheduled from 12:00 PM by notice.
