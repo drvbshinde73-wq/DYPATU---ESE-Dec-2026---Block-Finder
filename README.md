@@ -103,3 +103,4 @@ An online session has `"mode": "Online"`; the page then shows only the Computer 
 - 04/01/2027 Session III (02:30 PM – 04:30 PM) Offline: 51 students in CR-37 (30), CR-38 (21).
 - 05/01/2027 Session II (12:00 PM – 02:00 PM) Offline: 23 students in CR-37 (23).
 - 05/01/2027 Session III (02:30 PM – 04:30 PM) Offline: 18 students in CR-37 (18).
+- ESE January 2027 time table (DYP-ATU/Exam/986 dated 01/01/2027) added at docs/ESE_Time_Table_January_2027.pdf and linked on the page.
